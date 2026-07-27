@@ -1,12 +1,12 @@
 # Project 2: Internal Security Audit & Compliance Assessment
 
 ## Executive Summary
-Botium Toys is experiencing rapid international growth, raising its risk profile. This audit provides a comprehensive evaluation of the company's current security posture using the NIST CSF framework. The assessment revealed critical vulnerabilities—primarily the lack of data encryption, weak password controls, and unrestricted employee access to sensitive cardholder data. By addressing these gaps through a phased remediation plan, Botium Toys can secure its infrastructure, achieve regulatory compliance (PCI DSS, GDPR), and protect its expanding global revenue.
+Botium Toys is experiencing rapid international growth, raising its risk profile. This audit provides a comprehensive evaluation of the company's current security posture using the NIST CSF framework. The assessment revealed critical vulnerabilities primarily the lack of data encryption, weak password controls, and unrestricted employee access to sensitive cardholder data. By addressing these gaps through a phased remediation plan, Botium Toys can secure its infrastructure, achieve regulatory compliance (PCI DSS, GDPR), and protect its expanding global revenue.
 
 ---
 
 ## Business Scenario: Botium Toys
-Botium Toys is a US-based small business that develops and sells toys physically and online. As their international e-commerce presence scales up—especially within the European Union (EU), their IT department is facing immense pressure to secure infrastructure and manage data safely. Currently, the company operates with a high risk score (8/10) due to a lack of formal access controls, missing data recovery plans, and zero encryption on customer financial data, exposing them to catastrophic regulatory fines and security breaches.
+Botium Toys is a US-based small business that develops and sells toys physically and online. As their international e-commerce presence scales up especially within the European Union (EU), their IT department is facing immense pressure to secure infrastructure and manage data safely. Currently, the company operates with a high risk score (8/10) due to a lack of formal access controls, missing data recovery plans, and zero encryption on customer financial data, exposing them to catastrophic regulatory fines and security breaches.
 
 - **Scope:** The entire security program at Botium Toys, including all IT-managed assets, internal processes, and compliance procedures.
 - **Primary Goal:** Evaluate the current security posture, fill out the controls checklist, and provide strategic recommendations to mitigate business-impacting risks and legal fines.
