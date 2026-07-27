@@ -6,7 +6,7 @@ Botium Toys is experiencing rapid international growth, raising its risk profile
 ---
 
 ## Business Scenario: Botium Toys
-Botium Toys is a US-based small business that develops and sells toys physically and online. As their international e-commerce presence scales up—especially within the European Union (EU)—their IT department is facing immense pressure to secure infrastructure and manage data safely. Currently, the company operates with a high risk score (8/10) due to a lack of formal access controls, missing data recovery plans, and zero encryption on customer financial data, exposing them to catastrophic regulatory fines and security breaches.
+Botium Toys is a US-based small business that develops and sells toys physically and online. As their international e-commerce presence scales up—especially within the European Union (EU), their IT department is facing immense pressure to secure infrastructure and manage data safely. Currently, the company operates with a high risk score (8/10) due to a lack of formal access controls, missing data recovery plans, and zero encryption on customer financial data, exposing them to catastrophic regulatory fines and security breaches.
 
 - **Scope:** The entire security program at Botium Toys, including all IT-managed assets, internal processes, and compliance procedures.
 - **Primary Goal:** Evaluate the current security posture, fill out the controls checklist, and provide strategic recommendations to mitigate business-impacting risks and legal fines.
